@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the house of the logo (docs/images/logo-light.svg), as on the phone, inside the circle the watch cuts -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <group android:scaleX="0.51" android:scaleY="0.51" android:translateX="23.40" android:translateY="24.16">
+        <path android:pathData="M4 50 L60 3 L116 50"
+            android:strokeWidth="5" android:strokeLineCap="round" android:strokeLineJoin="round" android:strokeColor="#E2B04A" />
+        <path android:pathData="M21 60h17.25v46a5 5 0 0 1-5 5h-7.25a5 5 0 0 1-5-5z" android:fillColor="#EEF6FF"
+            android:strokeWidth="2.4" android:strokeColor="#0E2A47" />
+        <path android:pathData="M41.85 60h17.25v40a5 5 0 0 1-5 5h-7.25a5 5 0 0 1-5-5z" android:fillColor="#E2B04A"
+            android:strokeWidth="2.4" android:strokeColor="#0E2A47" />
+        <path android:pathData="M62.7 60h17.25v46a5 5 0 0 1-5 5h-7.25a5 5 0 0 1-5-5z" android:fillColor="#EEF6FF"
+            android:strokeWidth="2.4" android:strokeColor="#0E2A47" />
+        <path android:pathData="M83.55 60h17.25v46a5 5 0 0 1-5 5h-7.25a5 5 0 0 1-5-5z" android:fillColor="#EEF6FF"
+            android:strokeWidth="2.4" android:strokeColor="#0E2A47" />
+        <path android:pathData="M34.05 60h12v26a3 3 0 0 1-3 3h-5a3 3 0 0 1-3-3z" android:fillColor="#0B1A30" />
+        <path android:pathData="M54.9 60h12v26a3 3 0 0 1-3 3h-5a3 3 0 0 1-3-3z" android:fillColor="#0B1A30" />
+        <path android:pathData="M75.75 60h12v26a3 3 0 0 1-3 3h-5a3 3 0 0 1-3-3z" android:fillColor="#0B1A30" />
+        <path android:pathData="M12 58 L60 17 L108 58"
+            android:strokeWidth="10" android:strokeLineCap="round" android:strokeLineJoin="round">
+            <aapt:attr name="android:strokeColor">
+                <gradient android:type="linear" android:startX="12" android:startY="17" android:endX="108" android:endY="58"
+                    android:startColor="#8AD6FF" android:endColor="#1D6BE0" />
+            </aapt:attr>
+        </path>
+    </group>
+</vector>
