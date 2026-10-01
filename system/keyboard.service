@@ -1,0 +1,18 @@
+# @APP_TITLE@: writes the keyboard picked on the lesson screen into the configuration.
+[Unit]
+Description=@APP_TITLE@ keyboard from the lesson screen
+
+[Service]
+Type=oneshot
+ExecStart=@OPT_DIR@/setup/keyboard_apply.sh
+TimeoutStartSec=2min
+
+# Root, because the configuration is root's and the services are restarted. It restarts the
+# lesson engine that asked, so it must not be a child of it: the path unit starts it on its own.
+PrivateTmp=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+RestrictRealtime=yes
+ProtectClock=yes
+ProtectHostname=yes
+UMask=0022

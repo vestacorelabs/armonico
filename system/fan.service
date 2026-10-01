@@ -1,0 +1,27 @@
+# @APP_TITLE@: the Argon Fan HAT's fan on I2C, by the mode in @ETC_DIR@/fan.conf (device/fan.py).
+# A template: install.sh fills in the @...@ placeholders. Enabled only on an Armonico Pi (install.sh --device on a
+# Pi); started and stopped by root_actions fan-set when the screen changes the mode. With the mode "none" it
+# writes its state and ends at once.
+
+[Unit]
+Description=@APP_TITLE@ Pi fan (Argon Fan HAT)
+
+[Service]
+Type=simple
+ExecStart=@OPT_DIR@/venv/bin/python @OPT_DIR@/device/fan.py
+Restart=on-failure
+RestartSec=5
+# root: /dev/i2c-1 and the i2c-dev module (loaded by fan.py when the bus is not there yet)
+ProtectSystem=strict
+ReadWritePaths=/run
+ProtectHome=yes
+PrivateTmp=yes
+NoNewPrivileges=yes
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+UMask=0022
+
+[Install]
+WantedBy=multi-user.target

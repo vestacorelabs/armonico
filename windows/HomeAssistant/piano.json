@@ -1,0 +1,912 @@
+{
+ "mqtt": {
+  "sensor": [
+   {
+    "name": "Armonico Windows Status",
+    "unique_id": "armonico_windows_status",
+    "state_topic": "pianoWindows/status",
+    "icon": "mdi:piano",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   },
+   {
+    "name": "Armonico Windows Alert",
+    "unique_id": "armonico_windows_alert",
+    "state_topic": "pianoWindows/alert",
+    "icon": "mdi:alert",
+    "entity_category": "diagnostic",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   },
+   {
+    "name": "Armonico Windows Port",
+    "unique_id": "armonico_windows_port",
+    "state_topic": "pianoWindows/port",
+    "icon": "mdi:usb-port",
+    "entity_category": "diagnostic",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   },
+   {
+    "name": "Armonico Windows Play Status",
+    "unique_id": "armonico_windows_play_status",
+    "state_topic": "pianoWindows/play/status",
+    "icon": "mdi:play-pause",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   },
+   {
+    "name": "Armonico Windows Now Playing",
+    "unique_id": "armonico_windows_now_playing",
+    "state_topic": "pianoWindows/play/current",
+    "icon": "mdi:music-note",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   },
+   {
+    "name": "Armonico Windows Play Source",
+    "unique_id": "armonico_windows_play_source",
+    "state_topic": "pianoWindows/play/source",
+    "icon": "mdi:account-music",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   },
+   {
+    "name": "Armonico Windows Play Duration",
+    "unique_id": "armonico_windows_play_duration",
+    "state_topic": "pianoWindows/play/duration",
+    "icon": "mdi:timer-outline",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   },
+   {
+    "name": "Armonico Windows Last Finished",
+    "unique_id": "armonico_windows_last_finished",
+    "state_topic": "pianoWindows/play/last_finished",
+    "icon": "mdi:music-note-outline",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   },
+   {
+    "name": "Armonico Windows Play Stopped By",
+    "unique_id": "armonico_windows_play_stopped_by",
+    "state_topic": "pianoWindows/play/stopped_by",
+    "icon": "mdi:stop-circle-outline",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   },
+   {
+    "name": "Armonico Windows Alarm Status",
+    "unique_id": "armonico_windows_alarm_status",
+    "state_topic": "pianoWindows/alarm/status",
+    "icon": "mdi:alarm",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   },
+   {
+    "name": "Armonico Windows Alarm Stopped By",
+    "unique_id": "armonico_windows_alarm_stopped_by",
+    "state_topic": "pianoWindows/alarm/stopped_by",
+    "icon": "mdi:alarm-off",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   },
+   {
+    "name": "Armonico Windows Alarm Last Song",
+    "unique_id": "armonico_windows_alarm_last_song",
+    "state_topic": "pianoWindows/alarm/last_song",
+    "icon": "mdi:alarm-note",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   },
+   {
+    "name": "Armonico Windows Alarm Error",
+    "unique_id": "armonico_windows_alarm_error",
+    "state_topic": "pianoWindows/alarm/error",
+    "icon": "mdi:alarm-off",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   },
+   {
+    "name": "Armonico Windows Last Shortcut",
+    "unique_id": "armonico_windows_last_shortcut",
+    "state_topic": "pianoWindows/shortcut",
+    "icon": "mdi:keyboard",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   },
+   {
+    "name": "Armonico Windows Log",
+    "unique_id": "armonico_windows_log",
+    "state_topic": "pianoWindows/log",
+    "icon": "mdi:text-long",
+    "entity_category": "diagnostic",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   },
+   {
+    "name": "Armonico Windows Disconnect Reason",
+    "unique_id": "armonico_windows_disconnect_reason",
+    "state_topic": "pianoWindows/disconnect/reason",
+    "icon": "mdi:usb-flash-drive-outline",
+    "entity_category": "diagnostic",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   },
+   {
+    "name": "Armonico Windows Disconnect Source",
+    "unique_id": "armonico_windows_disconnect_source",
+    "state_topic": "pianoWindows/disconnect/source",
+    "entity_category": "diagnostic",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   },
+   {
+    "name": "Armonico Windows Disconnect Uptime",
+    "unique_id": "armonico_windows_disconnect_uptime",
+    "state_topic": "pianoWindows/disconnect/uptime",
+    "entity_category": "diagnostic",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   },
+   {
+    "name": "Armonico Windows Disconnect Activity",
+    "unique_id": "armonico_windows_disconnect_activity",
+    "state_topic": "pianoWindows/disconnect/activity",
+    "entity_category": "diagnostic",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   },
+   {
+    "name": "Armonico Windows Disconnect Time",
+    "unique_id": "armonico_windows_disconnect_time",
+    "state_topic": "pianoWindows/disconnect/time",
+    "entity_category": "diagnostic",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   },
+   {
+    "name": "Armonico Windows Game Status",
+    "unique_id": "armonico_windows_game_status",
+    "state_topic": "pianoWindows/game/status",
+    "icon": "mdi:school",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   },
+   {
+    "name": "Armonico Windows Game Song",
+    "unique_id": "armonico_windows_game_song",
+    "state_topic": "pianoWindows/game/song",
+    "icon": "mdi:music-box",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   },
+   {
+    "name": "Armonico Windows Game Score",
+    "unique_id": "armonico_windows_game_score",
+    "state_topic": "pianoWindows/game/score",
+    "unit_of_measurement": "%",
+    "state_class": "measurement",
+    "icon": "mdi:star",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   },
+   {
+    "name": "Armonico Windows Game Keyboard",
+    "unique_id": "armonico_windows_game_keyboard",
+    "state_topic": "pianoWindows/game/piano",
+    "icon": "mdi:usb",
+    "entity_category": "diagnostic",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   },
+   {
+    "name": "Armonico Windows Language",
+    "unique_id": "armonico_windows_language",
+    "state_topic": "pianoWindows/lang",
+    "icon": "mdi:translate",
+    "entity_category": "diagnostic",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   },
+   {
+    "name": "Armonico Windows Profile",
+    "unique_id": "armonico_windows_profile",
+    "state_topic": "pianoWindows/profile",
+    "icon": "mdi:account-music",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   },
+   {
+    "name": "Armonico Windows Lessons Today",
+    "unique_id": "armonico_windows_lessons_today",
+    "state_topic": "pianoWindows/practice",
+    "value_template": "{{ value_json.lessons_today }}",
+    "json_attributes_topic": "pianoWindows/practice",
+    "state_class": "measurement",
+    "icon": "mdi:calendar-check",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   },
+   {
+    "name": "Armonico Windows Parts Due",
+    "unique_id": "armonico_windows_parts_due",
+    "state_topic": "pianoWindows/practice",
+    "value_template": "{{ value_json.due }}",
+    "state_class": "measurement",
+    "icon": "mdi:repeat",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   },
+   {
+    "name": "Armonico Windows Streak",
+    "unique_id": "armonico_windows_streak",
+    "state_topic": "pianoWindows/practice",
+    "value_template": "{{ value_json.streak }}",
+    "unit_of_measurement": "days",
+    "icon": "mdi:fire",
+    "device": {
+     "identifiers": [
+      "armonico_windows_bridge"
+     ],
+     "name": "Armonico Windows",
+     "manufacturer": "Vesta Core Labs",
+     "model": "MIDI bridge"
+    }
+   }
+  ]
+ },
+ "input_boolean": {
+  "armonico_windows_alarm_stop": {
+   "name": "Armonico Windows Alarm Stop",
+   "icon": "mdi:alarm-off"
+  }
+ },
+ "input_text": {
+  "armonico_windows_log_chat_id": {
+   "name": "Armonico Windows Log Chat ID",
+   "icon": "mdi:message-text"
+  },
+  "armonico_windows_alert_chat_id": {
+   "name": "Armonico Windows Alert Chat ID",
+   "icon": "mdi:message-alert"
+  },
+  "armonico_windows_bot_entry": {
+   "name": "Armonico Windows Telegram Bot",
+   "icon": "mdi:robot"
+  },
+  "armonico_windows_own_bot": {
+   "name": "Armonico Windows Own Telegram Bot",
+   "icon": "mdi:robot-happy"
+  }
+ },
+ "input_datetime": {
+  "armonico_windows_last_played": {
+   "name": "Armonico Windows Last Played",
+   "has_date": true,
+   "has_time": true
+  }
+ },
+ "automation": [
+  {
+   "id": "armonico_windows_telegram_commands",
+   "alias": "Armonico Windows: Telegram commands",
+   "mode": "queued",
+   "triggers": [
+    {
+     "trigger": "event",
+     "event_type": "telegram_command"
+    }
+   ],
+   "variables": {
+    "command": "{{ trigger.event.data.command }}",
+    "chat": "{{ trigger.event.data.chat_id }}",
+    "bot": "{{ (trigger.event.data.bot or {}).get('config_entry_id', '') }}",
+    "words": "{{ trigger.event.data.args or [] }}",
+    "target": "{{ (words[0] | lower) if words and (words[0] | lower) in ['piano', 'device', 'android', 'windows'] else '' }}",
+    "args": "{{ (words[1:] if target else words) | join(' ') }}",
+    "via": "{{ ((trigger.event.data.bot or {}).get('username') or '') | lower }}",
+    "own": "{{ states('input_text.armonico_windows_own_bot') | lower | replace('@', '') | trim }}",
+    "claimed": "{{ [states('input_text.piano_own_bot'), states('input_text.armonico_pi_own_bot'), states('input_text.armonico_android_own_bot'), states('input_text.armonico_windows_own_bot')] | map('lower') | map('replace', '@', '') | map('trim') | reject('in', ['', 'unknown', 'unavailable']) | list }}",
+    "mine": "{{ target == 'windows' or (target == '' and ((own != '' and via == own) or (via not in claimed and states('sensor.piano_status') in ['unknown', 'unavailable'] and states('sensor.armonico_pi_status') in ['unknown', 'unavailable'] and states('sensor.armonico_android_status') in ['unknown', 'unavailable']))) }}",
+    "admin": "__ARMONICO_ADMIN_SECRET__"
+   },
+   "conditions": [
+    "{{ mine }}"
+   ],
+   "actions": [
+    {
+     "if": [
+      "{{ bot != '' and states('input_text.armonico_windows_bot_entry') != bot }}"
+     ],
+     "then": [
+      {
+       "action": "input_text.set_value",
+       "target": {
+        "entity_id": "input_text.armonico_windows_bot_entry"
+       },
+       "data": {
+        "value": "{{ bot }}"
+       }
+      }
+     ]
+    },
+    {
+     "if": [
+      "{{ states('input_text.armonico_windows_alert_chat_id') != chat | string }}"
+     ],
+     "then": [
+      {
+       "action": "input_text.set_value",
+       "target": {
+        "entity_id": "input_text.armonico_windows_alert_chat_id"
+       },
+       "data": {
+        "value": "{{ chat }}"
+       }
+      }
+     ]
+    },
+    {
+     "choose": [
+      {
+       "conditions": "{{ command == '/pianostatus' }}",
+       "sequence": [
+        {
+         "action": "telegram_bot.send_message",
+         "data": {
+          "config_entry_id": "{{ bot }}",
+          "chat_id": "{{ chat | int }}",
+          "parse_mode": "plain_text",
+          "message": "{%- macro nice(s) -%}{{ s | regex_replace('([a-z])([A-Z])', '\\\\1 \\\\2') | replace('_', ' ') | trim }}{%- endmacro -%}\n{%- set bad = ['unknown', 'unavailable', 'none', ''] -%}\n{%- set st = states('sensor.armonico_windows_status') -%}\n{%- set conn = {'online': 'connected ✅', 'offline': 'offline ❌', 'starting': 'starting 🟡',\n                'resetting': 'resetting 🔄', 'reconnecting': 'reconnecting ⏳',\n                'disconnected': 'disconnected ⚠️', 'timeout': 'did not come back ⛔',\n                'stuck': 'stuck, switch it off and on 🔌'} -%}\n{%- set playing = states('sensor.armonico_windows_play_status') == 'playing' -%}\n{%- set source = states('sensor.armonico_windows_play_source') -%}\n{%- set alarm_on = states('sensor.armonico_windows_alarm_status') == 'on' -%}\n{%- set stopped_by = states('sensor.armonico_windows_alarm_stopped_by') -%}\n{%- set last_sc = states('sensor.armonico_windows_last_shortcut') -%}\n{%- set last_song = states('sensor.armonico_windows_last_finished') -%}\n{%- set song_stop = states('sensor.armonico_windows_play_stopped_by') -%}\n{%- set alarm_song = states('sensor.armonico_windows_alarm_last_song') -%}\n{#- Hebrew: each line starts with an invisible right-to-left mark (U+200F) and ends with its emoji,\n    and the date starts with a left-to-right mark (U+200E) so the day and the time keep their order -#}\n{%- if is_state('sensor.armonico_windows_language', 'he') -%}\n{%- set conn = {'online': 'מחוברת ✅', 'offline': 'לא מחוברת ❌', 'starting': 'עולה 🟡',\n                'resetting': 'מתאפסת 🔄', 'reconnecting': 'מתחברת מחדש ⏳',\n                'disconnected': 'התנתקה ⚠️', 'timeout': 'לא חזרה ⛔',\n                'stuck': 'תקועה, צריך לכבות ולהדליק 🔌'} -%}\n‏מצב Armonico Windows 🎹\n\n‏מקלדת: {{ conn.get(st, st) }} 🔌\n‏נגן: {{ 'מנגן 🎶' if playing else 'במנוחה 💤' }} 🎼\n{%- if playing %}\n‏מתנגן עכשיו: {{ nice(states('sensor.armonico_windows_now_playing')) }} ▶️\n‏אורך: {{ states('sensor.armonico_windows_play_duration') }} ⏱️\n{%- if source not in bad %}\n‏הופעל על ידי: {{ source }} 🤖\n{%- endif %}\n{%- elif last_song not in bad %}\n‏השיר האחרון: {{ nice(last_song) }} ⏮️\n{%- if song_stop == 'Finished' %}\n‏נוגן עד הסוף ✅\n{%- elif song_stop not in bad %}\n‏נעצר על ידי: {{ song_stop }} 🛑\n{%- endif %}\n{%- endif %}\n\n‏שעון מעורר: {{ 'מצלצל 🔔' if alarm_on else 'כבוי 🔕' }} ⏰\n{%- if alarm_song not in bad %}\n‏שיר ההשכמה האחרון: {{ nice(alarm_song) }} 🎵\n{%- endif %}\n{%- if not alarm_on and stopped_by not in bad and not (alarm_song == last_song and stopped_by == song_stop) %}\n‏נעצר על ידי: {{ stopped_by }} 🛑\n{%- endif %}\n\n‏הקיצור האחרון: {{ nice(last_sc) if last_sc not in bad else 'אין' }} ⌨️\n‏עודכן: ‎{{ now().strftime('%d/%m %H:%M:%S') }} 🕐\n{%- else -%}\n🎹 Armonico Windows status\n\n🔌 Keyboard: {{ conn.get(st, st) }}\n🎼 Player: {{ 'playing 🎶' if playing else 'idle 💤' }}\n{%- if playing %}\n▶️ Now playing: {{ nice(states('sensor.armonico_windows_now_playing')) }}\n⏱️ Length: {{ states('sensor.armonico_windows_play_duration') }}\n{%- if source not in bad %}\n🤖 Started by: {{ source }}\n{%- endif %}\n{%- elif last_song not in bad %}\n⏮️ Last song: {{ nice(last_song) }}\n{%- if song_stop == 'Finished' %}\n✅ Played to the end\n{%- elif song_stop not in bad %}\n🛑 Stopped by: {{ song_stop }}\n{%- endif %}\n{%- endif %}\n\n⏰ Alarm: {{ 'ringing 🔔' if alarm_on else 'off 🔕' }}\n{%- if alarm_song not in bad %}\n🎵 Last alarm song: {{ nice(alarm_song) }}\n{%- endif %}\n{%- if not alarm_on and stopped_by not in bad and not (alarm_song == last_song and stopped_by == song_stop) %}\n🛑 Stopped by: {{ stopped_by }}\n{%- endif %}\n\n⌨️ Last shortcut: {{ nice(last_sc) if last_sc not in bad else 'none' }}\n🕐 Updated: {{ now().strftime('%d/%m %H:%M:%S') }}\n{%- endif %}"
+         }
+        }
+       ]
+      },
+      {
+       "conditions": "{{ command == '/showlog' }}",
+       "sequence": [
+        {
+         "action": "input_text.set_value",
+         "target": {
+          "entity_id": "input_text.armonico_windows_log_chat_id"
+         },
+         "data": {
+          "value": "{{ chat }}"
+         }
+        },
+        {
+         "action": "mqtt.publish",
+         "data": {
+          "topic": "pianoWindows/log/control",
+          "payload": "start"
+         }
+        },
+        {
+         "action": "telegram_bot.send_message",
+         "data": {
+          "config_entry_id": "{{ bot }}",
+          "chat_id": "{{ chat | int }}",
+          "message": "{{ '‏הלוג החי פועל 🟢' if is_state('sensor.armonico_windows_language', 'he') else '🟢 Live log on' }}"
+         }
+        }
+       ]
+      },
+      {
+       "conditions": "{{ command == '/stoplog' }}",
+       "sequence": [
+        {
+         "action": "mqtt.publish",
+         "data": {
+          "topic": "pianoWindows/log/control",
+          "payload": "stop"
+         }
+        },
+        {
+         "action": "input_text.set_value",
+         "target": {
+          "entity_id": "input_text.armonico_windows_log_chat_id"
+         },
+         "data": {
+          "value": ""
+         }
+        },
+        {
+         "action": "telegram_bot.send_message",
+         "data": {
+          "config_entry_id": "{{ bot }}",
+          "chat_id": "{{ chat | int }}",
+          "message": "{{ '‏הלוג החי כבוי 🔴' if is_state('sensor.armonico_windows_language', 'he') else '🔴 Live log off' }}"
+         }
+        }
+       ]
+      },
+      {
+       "conditions": "{{ command == '/pianostop' }}",
+       "sequence": [
+        {
+         "action": "mqtt.publish",
+         "data": {
+          "topic": "pianoWindows/stop",
+          "payload": "Telegram"
+         }
+        },
+        {
+         "action": "telegram_bot.send_message",
+         "data": {
+          "config_entry_id": "{{ bot }}",
+          "chat_id": "{{ chat | int }}",
+          "message": "{{ '‏נשלחה עצירה ⏹️' if is_state('sensor.armonico_windows_language', 'he') else '⏹️ Stop sent' }}"
+         }
+        }
+       ]
+      },
+      {
+       "conditions": "{{ command in ['/pianoplay', '/pianosongs'] }}",
+       "sequence": [
+        {
+         "action": "mqtt.publish",
+         "data": {
+          "topic": "pianoWindows/shortcut/cmd",
+          "payload": "{{ {'/pianoplay': 'play', '/pianosongs': 'songs'}[command] }}|{{ chat }}|{{ args }}"
+         }
+        },
+        {
+         "wait_for_trigger": [
+          {
+           "trigger": "mqtt",
+           "topic": "pianoWindows/shortcut/reply"
+          }
+         ],
+         "timeout": "00:00:12",
+         "continue_on_timeout": true
+        },
+        {
+         "if": [
+          "{{ wait.trigger is none }}"
+         ],
+         "then": [
+          {
+           "action": "telegram_bot.send_message",
+           "data": {
+            "config_entry_id": "{{ bot }}",
+            "chat_id": "{{ chat | int }}",
+            "message": "{{ '‏אין תשובה מהפסנתר. צריך להדליק את המקלדת (או לחבר מחדש את כבל ה-USB) ולשלוח שוב 🔌'\n   if is_state('sensor.armonico_windows_language', 'he') else\n   '🔌 No answer from the piano. Turn the keyboard on (or replug its USB cable) and send it again' }}"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "conditions": "{{ command == '/pianoreset' }}",
+       "sequence": [
+        {
+         "action": "mqtt.publish",
+         "data": {
+          "topic": "pianoWindows/shortcut/cmd",
+          "payload": "{% set ts = now().timestamp() | int %}{% set n = range(100000000, 999999999) | random %}reset|{{ chat }}|mac:{{ ts }}.{{ n }}.{{ sha256(admin ~ '|' ~ sha256(admin ~ '|reset|' ~ ts ~ '|' ~ n ~ '|' ~ '')) }}"
+         }
+        },
+        {
+         "wait_for_trigger": [
+          {
+           "trigger": "mqtt",
+           "topic": "pianoWindows/shortcut/reply"
+          }
+         ],
+         "timeout": "00:00:12",
+         "continue_on_timeout": true
+        },
+        {
+         "if": [
+          "{{ wait.trigger is none }}"
+         ],
+         "then": [
+          {
+           "action": "telegram_bot.send_message",
+           "data": {
+            "config_entry_id": "{{ bot }}",
+            "chat_id": "{{ chat | int }}",
+            "message": "{{ '‏אין תשובה מהפסנתר. צריך להדליק את המקלדת (או לחבר מחדש את כבל ה-USB) ולשלוח שוב 🔌'\n   if is_state('sensor.armonico_windows_language', 'he') else\n   '🔌 No answer from the piano. Turn the keyboard on (or replug its USB cable) and send it again' }}"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "conditions": "{{ command in ['/seqlist', '/seqadd', '/seqdel', '/seqlearn', '/seqcancel', '/run', '/help', '/start'] }}",
+       "sequence": [
+        {
+         "action": "mqtt.publish",
+         "data": {
+          "topic": "pianoWindows/shortcut/cmd",
+          "payload": "{{ 'run' if command == '/run' else ('help' if command in ['/help', '/start'] else command[4:]) }}|{{ chat }}|{{ args }}"
+         }
+        },
+        {
+         "wait_for_trigger": [
+          {
+           "trigger": "mqtt",
+           "topic": "pianoWindows/shortcut/reply"
+          }
+         ],
+         "timeout": "00:00:12",
+         "continue_on_timeout": true
+        },
+        {
+         "if": [
+          "{{ wait.trigger is none }}"
+         ],
+         "then": [
+          {
+           "action": "telegram_bot.send_message",
+           "data": {
+            "config_entry_id": "{{ bot }}",
+            "chat_id": "{{ chat | int }}",
+            "message": "{{ '‏אין תשובה מהפסנתר. צריך להדליק את המקלדת (או לחבר מחדש את כבל ה-USB) ולשלוח שוב 🔌'\n   if is_state('sensor.armonico_windows_language', 'he') else\n   '🔌 No answer from the piano. Turn the keyboard on (or replug its USB cable) and send it again' }}"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "conditions": "{{ command in ['/lesson', '/lessons', '/lessonstop', '/getmidi'] }}",
+       "sequence": [
+        {
+         "action": "mqtt.publish",
+         "data": {
+          "topic": "pianoWindows/game/cmd",
+          "payload": "{{ command[1:] }}|{{ chat }}|{{ args }}"
+         }
+        }
+       ]
+      },
+      {
+       "conditions": "{{ command == '/pianoprofile' }}",
+       "sequence": [
+        {
+         "action": "mqtt.publish",
+         "data": {
+          "topic": "pianoWindows/game/cmd",
+          "payload": "{% set ts = now().timestamp() | int %}{% set n = range(100000000, 999999999) | random %}profile|{{ chat }}|mac:{{ ts }}.{{ n }}.{{ sha256(admin ~ '|' ~ sha256(admin ~ '|profile|' ~ ts ~ '|' ~ n ~ '|' ~ (args | trim))) }} {{ args }}"
+         }
+        }
+       ]
+      },
+      {
+       "conditions": "{{ command == '/pianocode' }}",
+       "sequence": [
+        {
+         "action": "mqtt.publish",
+         "data": {
+          "topic": "pianoWindows/game/cmd",
+          "payload": "{% set ts = now().timestamp() | int %}{% set n = range(100000000, 999999999) | random %}code|{{ chat }}|mac:{{ ts }}.{{ n }}.{{ sha256(admin ~ '|' ~ sha256(admin ~ '|code|' ~ ts ~ '|' ~ n ~ '|' ~ '')) }}"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "armonico_windows_telegram_forward",
+   "alias": "Armonico Windows: forward replies and the live log to Telegram",
+   "mode": "queued",
+   "max": 30,
+   "triggers": [
+    {
+     "trigger": "mqtt",
+     "topic": "pianoWindows/log",
+     "id": "log"
+    },
+    {
+     "trigger": "mqtt",
+     "topic": "pianoWindows/shortcut/reply",
+     "id": "reply"
+    }
+   ],
+   "actions": [
+    {
+     "choose": [
+      {
+       "conditions": [
+        {
+         "condition": "trigger",
+         "id": "log"
+        },
+        "{{ states('input_text.armonico_windows_log_chat_id') not in ['', 'unknown', 'unavailable'] }}"
+       ],
+       "sequence": [
+        {
+         "action": "telegram_bot.send_message",
+         "data": {
+          "config_entry_id": "{{ states('input_text.armonico_windows_bot_entry') }}",
+          "chat_id": "{{ states('input_text.armonico_windows_log_chat_id') | int }}",
+          "parse_mode": "plain_text",
+          "message": "{{ trigger.payload }}"
+         }
+        }
+       ]
+      },
+      {
+       "conditions": [
+        {
+         "condition": "trigger",
+         "id": "reply"
+        },
+        "{{ trigger.payload.split('|', 1)[0] | regex_match('^-?[0-9]+$') }}"
+       ],
+       "sequence": [
+        {
+         "variables": {
+          "parts": "{{ trigger.payload.split('|', 1) }}"
+         }
+        },
+        {
+         "action": "telegram_bot.send_message",
+         "data": {
+          "config_entry_id": "{{ states('input_text.armonico_windows_bot_entry') }}",
+          "chat_id": "{{ parts[0] | int }}",
+          "parse_mode": "plain_text",
+          "message": "{{ parts[1] }}"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "armonico_windows_alert_forward",
+   "alias": "Armonico Windows: forward keyboard alerts to Telegram",
+   "mode": "queued",
+   "max": 10,
+   "triggers": [
+    {
+     "trigger": "mqtt",
+     "topic": "pianoWindows/alert"
+    }
+   ],
+   "conditions": [
+    "{{ trigger.payload | trim != '' }}",
+    "{{ states('input_text.armonico_windows_alert_chat_id') not in ['', 'unknown', 'unavailable'] }}"
+   ],
+   "actions": [
+    {
+     "action": "telegram_bot.send_message",
+     "data": {
+      "config_entry_id": "{{ states('input_text.armonico_windows_bot_entry') }}",
+      "chat_id": "{{ states('input_text.armonico_windows_alert_chat_id') | int }}",
+      "parse_mode": "plain_text",
+      "message": "{{ trigger.payload }}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "armonico_windows_alarm_stopped",
+   "alias": "Armonico Windows: alarm stopped",
+   "mode": "single",
+   "triggers": [
+    {
+     "trigger": "mqtt",
+     "topic": "pianoWindows/alarm/stopped_by"
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "template",
+     "value_template": "{{ trigger.payload not in ['unknown', 'Keyboard disconnected', 'Playback error', 'unavailable', '']\n   and not trigger.payload.startswith('Reset') }}"
+    },
+    {
+     "condition": "state",
+     "entity_id": "input_boolean.armonico_windows_alarm_stop",
+     "state": "off"
+    }
+   ],
+   "actions": [
+    {
+     "action": "input_boolean.turn_on",
+     "target": {
+      "entity_id": "input_boolean.armonico_windows_alarm_stop"
+     }
+    }
+   ]
+  },
+  {
+   "id": "armonico_windows_last_played",
+   "alias": "Armonico Windows: last played",
+   "mode": "queued",
+   "triggers": [
+    {
+     "trigger": "mqtt",
+     "topic": "pianoWindows/shortcut"
+    }
+   ],
+   "actions": [
+    {
+     "action": "input_datetime.set_datetime",
+     "target": {
+      "entity_id": "input_datetime.armonico_windows_last_played"
+     },
+     "data": {
+      "datetime": "{{ now().strftime('%Y-%m-%d %H:%M:%S') }}"
+     }
+    }
+   ]
+  }
+ ]
+}

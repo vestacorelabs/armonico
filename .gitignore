@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Local settings and data, never committed
+config.env
+*.env
+lessons.json
+shortcuts.conf
+*.lock
+*.tmp
+
+# Editors and systems
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Runtime data, never committed
+profiles.json
+history.json
+settings.json
+screen_code
+screen_secret
+last_chat
+edit-mode
+text_overrides.json
+update-request
+update-status.json
+recordings/
+mqtt/
+*.log
+
+# Built release files
+dist/
+
+# Optional add-ons (lessons/piano_addons.py)
+addons/
+
+# Windows app (windows/): build output, the engine zip and the downloads it is made from
+windows/bin/
+windows/obj/
+windows/engine/
+windows/tools/build-engine/cache/
+windows/installer/Output/
+windows/tools/*/bin/
+windows/tools/*/obj/
+*.user
+.vs/
+# the example shortcuts file that ships with the Windows app is source, not local data
+!windows/shortcuts.conf

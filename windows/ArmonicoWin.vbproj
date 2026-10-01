@@ -1,0 +1,108 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>ArmonicoWin</RootNamespace>
+    <AssemblyName>Armonico</AssemblyName>
+    <StartupObject>ArmonicoWin.Program</StartupObject>
+    <Company>Vesta Core Labs</Company>
+    <Product>Armonico</Product>
+    <OptionStrict>On</OptionStrict>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionInfer>On</OptionInfer>
+    <!-- lets the project build on Linux too; Windows ignores it -->
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <!-- these controls are built in code, never in the designer -->
+    <NoWarn>$(NoWarn);WFO1000</NoWarn>
+    <!-- no IntelliSense .xml files of referenced DLLs next to the published EXE -->
+    <AllowedReferenceRelatedFileExtensions>.pdb</AllowedReferenceRelatedFileExtensions>
+    <ApplicationIcon>Assets\armonico.ico</ApplicationIcon>
+    <!-- One version for Linux and Windows: the VERSION file at the root of the repository.
+         Outside the repository (a loose copy of this folder) it falls back to 0.0. -->
+    <ArmonicoVersionFile>$(MSBuildThisFileDirectory)..\VERSION</ArmonicoVersionFile>
+    <Version Condition="Exists('$(ArmonicoVersionFile)')">$([System.IO.File]::ReadAllText('$(ArmonicoVersionFile)').Trim())</Version>
+    <Version Condition="'$(Version)' == ''">0.0</Version>
+    <!-- Application.ProductVersion must be "1.0", not "1.0+<git hash>": the updater compares it -->
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <Copyright>Copyright (c) 2026 Vesta Core Labs</Copyright>
+  </PropertyGroup>
+
+  <!-- Inside the armonico repository the piano samples and the songs are the Linux version's
+       own files (lessons/sounds/piano, setup/music), so they exist once. A loose copy of this
+       folder uses its own Assets\piano and songs instead. -->
+  <PropertyGroup>
+    <ArmonicoRepo>$(MSBuildThisFileDirectory)..\</ArmonicoRepo>
+    <PianoSamples Condition="Exists('$(ArmonicoRepo)lessons\sounds\piano\C4.mp3')">$(ArmonicoRepo)lessons\sounds\piano\</PianoSamples>
+    <PianoSamples Condition="'$(PianoSamples)' == ''">Assets\piano\</PianoSamples>
+    <BundledSongs Condition="Exists('$(ArmonicoRepo)setup\music\SOURCES.md')">$(ArmonicoRepo)setup\music\</BundledSongs>
+    <BundledSongs Condition="'$(BundledSongs)' == ''">songs\</BundledSongs>
+  </PropertyGroup>
+
+  <!-- The .NET runtime pack brings Microsoft.DiaSymReader.Native, a closed-source reader of Windows PDB
+       files used only by debuggers. Armonico ships without PDBs (DebugType none), so it is left out and
+       every file in the program is open source (see docs/code-signing-policy.md). -->
+  <Target Name="DropDiaSymReader" AfterTargets="ComputeResolvedFilesToPublishList">
+    <ItemGroup>
+      <ResolvedFileToPublish Remove="@(ResolvedFileToPublish)"
+                             Condition="$([System.String]::Copy('%(Filename)').StartsWith('Microsoft.DiaSymReader.Native'))" />
+    </ItemGroup>
+  </Target>
+
+  <!-- tools/lesson-tests is a project of its own (checks run under Windows or Wine) -->
+  <ItemGroup>
+    <Compile Remove="tools\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Import Include="System.Drawing" />
+    <Import Include="System.Windows.Forms" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MQTTnet" Version="5.2.0.1603" />
+    <PackageReference Include="NAudio" Version="3.3.0" />
+    <!-- lessons: the broker the lesson engine talks to (the window that shows its page is EdgeView) -->
+    <PackageReference Include="MQTTnet.Server" Version="5.2.0.1603" />
+    <!-- the QR code of the lesson screen's address for phones (Settings > Phones and tablets), drawn offline. MIT -->
+    <PackageReference Include="QRCoder" Version="1.8.1" />
+  </ItemGroup>
+
+  <!-- the logo and the icon live inside Armonico.exe -->
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\logo-dark.png" LogicalName="Armonico.logo-dark.png" />
+    <EmbeddedResource Include="Assets\icon-light.png" LogicalName="Armonico.icon-light.png" />
+    <EmbeddedResource Include="Assets\icon-dark.png" LogicalName="Armonico.icon-dark.png" />
+    <EmbeddedResource Include="Assets\armonico.ico" LogicalName="Armonico.armonico.ico" />
+    <EmbeddedResource Include="$(PianoSamples)*.mp3" LogicalName="Armonico.piano.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="Assets\Heebo-Regular.ttf" LogicalName="Armonico.Heebo-Regular.ttf" />
+    <EmbeddedResource Include="Assets\Heebo-Medium.ttf" LogicalName="Armonico.Heebo-Medium.ttf" />
+    <EmbeddedResource Include="Assets\Heebo-Bold.ttf" LogicalName="Armonico.Heebo-Bold.ttf" />
+    <EmbeddedResource Include="Assets\Heebo-SemiBold.ttf" LogicalName="Armonico.Heebo-SemiBold.ttf" />
+    <!-- the Telegram bot's picture, set by the Telegram wizard -->
+    <EmbeddedResource Include="Assets\bot-photo.jpg" LogicalName="Armonico.bot-photo.jpg" />
+    <!-- the Home Assistant package and blueprints (tools/ha-package/make-ha-json.py) -->
+    <EmbeddedResource Include="HomeAssistant\piano.json" LogicalName="Armonico.ha.piano.json" />
+    <EmbeddedResource Include="HomeAssistant\blueprint_*.yaml" LogicalName="Armonico.ha.%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <!-- songs and the shortcuts file are copied next to Armonico.exe -->
+  <ItemGroup>
+    <None Include="$(BundledSongs)*.mid;$(BundledSongs)SOURCES.md" Link="songs\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <None Include="shortcuts.conf" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <!-- the lesson engine (Python + lessons/), made by tools/build-engine/build-engine.sh.
+       Without the zip the app still builds; LessonHost then reports "Unavailable". -->
+  <!-- (packaging) one engine per processor: armonico-engine-arm64.zip for win-arm64
+       (PY_ARCH=arm64 build-engine.sh), armonico-engine.zip for everything else -->
+  <PropertyGroup>
+    <EngineZip Condition="'$(RuntimeIdentifier)' == 'win-arm64'">engine\armonico-engine-arm64.zip</EngineZip>
+    <EngineZip Condition="'$(EngineZip)' == ''">engine\armonico-engine.zip</EngineZip>
+  </PropertyGroup>
+  <ItemGroup Condition="Exists('$(EngineZip)')">
+    <EmbeddedResource Include="$(EngineZip)" LogicalName="Armonico.engine.zip" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,12 @@
+# @APP_TITLE@: the keyboard picked and measured on the lesson screen. The lesson engine runs
+# without root rights; it only writes the request file, and this root unit, which it cannot
+# change, writes the choice into the configuration.
+[Unit]
+Description=@APP_TITLE@ keyboard request
+
+[Path]
+PathExists=@VAR_DIR@/keyboard-request
+Unit=@APP@-keyboard.service
+
+[Install]
+WantedBy=multi-user.target
